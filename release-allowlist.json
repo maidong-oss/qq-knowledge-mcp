@@ -1,0 +1,7 @@
+{
+  ".env.example": "2316f7ef6db46f49d79a8bf8c901d32b50de54370cbf011a69c30822b0d56453",
+  "examples/demo.jsonl": "ee2cff04d353b62cf1954360ec49af895af07182574fb9701e093d78313ab970",
+  "tests/test_p0_hardening.py": "5d4c546d93642614577184ec7553af767772070e68f691c22fefba80d119ffec",
+  "plugins/qq-knowledge/qq_knowledge/assets/demo.jsonl": "ee2cff04d353b62cf1954360ec49af895af07182574fb9701e093d78313ab970",
+  "examples/community-validation/correction.jsonl": "9924dbafbe6abad41bb3db441ff4b9a864f3f4411e77427226b75295950a8cf5"
+}

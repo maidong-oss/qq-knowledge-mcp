@@ -1,0 +1,9 @@
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 101, "time": 1760000000, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "黎明队列探针等待时长先定为 12 秒，仍待压测。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 102, "time": 1760000060, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "合成无关事项 1：更新界面颜色样例。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 103, "time": 1760000120, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "合成无关事项 2：更新界面颜色样例。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 104, "time": 1760000180, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "合成无关事项 3：更新界面颜色样例。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 105, "time": 1760000240, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "合成无关事项 4：更新界面颜色样例。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 106, "time": 1760000300, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "合成无关事项 5：更新界面颜色样例。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 107, "time": 1760000360, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "合成无关事项 6：更新界面颜色样例。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 108, "time": 1760000420, "sender": "synthetic", "message": [{"type": "text", "data": {"text": "合成无关事项 7：更新界面颜色样例。"}}]}
+{"group_id": "10001", "group_name": "合成验收群", "message_id": 109, "time": 1760000480, "sender": "synthetic", "message": [{"type": "reply", "data": {"id": "101"}}, {"type": "text", "data": {"text": "更正：压测复核后正式采用 47 秒。前一条的 12 秒方案撤回。"}}]}

@@ -1,0 +1,43 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["build", "dist", "*.egg-info"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "S"]
+# These boundaries deliberately convert untrusted parser/network errors to safe codes.
+ignore = ["S110"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*.py" = ["S101", "S104", "S105", "S106"]
+"plugins/qq-knowledge/qq_knowledge/extract.py" = ["S603"]
+
+# SQL interpolates only fixed identifiers and generated question-mark placeholders.
+"plugins/qq-knowledge/qq_knowledge/db.py" = ["S608"]
+
+"scripts/smoke_installed.py" = ["S101", "S603"]
+
+# Fixed argv and synthetic Git repositories; no shell or retrieved commands.
+"scripts/privacy_scan.py" = ["S603", "S607"]
+"tests/test_p0_hardening.py" = ["S101", "S603", "S607"]
+
+# User-selected executable, fixed argv, no shell.
+"plugins/qq-knowledge/qq_knowledge/integration.py" = ["S603"]
+
+"scripts/release_check.py" = ["S603"]
+"scripts/smoke_frozen.py" = ["S101", "S603"]
+
+"scripts/check_codex_client.py" = ["S101"]
+"scripts/smoke_lifecycle.py" = ["S101", "S603"]
+"scripts/smoke_agent_install.py" = ["S101", "S603"]
+
+# Launch only the validated installed executable, fixed argv, no shell.
+"plugins/qq-knowledge/qq_knowledge/install_ui.py" = ["S603"]
+
+# Fixed Python executable and isolated synthetic Tk interaction, no shell.
+"tests/test_install_ui_completion.py" = ["S101", "S603"]
+"tests/test_installer_overlap_alias.py" = ["S101", "S603"]

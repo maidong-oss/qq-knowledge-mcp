@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qq-knowledge",
+  "version": "0.2.0-rc.3-onboarding2",
+  "description": "Read-only, local-first retrieval over explicitly authorized QQ group messages and files for Codex.",
+  "license": "MIT",
+  "keywords": [
+    "qq",
+    "mcp",
+    "codex",
+    "knowledge-search",
+    "read-only"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "QQ Knowledge",
+        "shortDescription": "Read authorized QQ group knowledge",
+        "longDescription": "Search locally indexed group messages and document text with source citations. No messaging or group administration.",
+        "developerName": "Community contributors",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ]
+      },
+      "onboardingSkill": "./skills/setup/SKILL.md"
+    }
+  }
+}

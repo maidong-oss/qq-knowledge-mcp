@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.exe -text
+*.dll -text
+*.pyd -text
+*.whl -text
+*.zip -text
+*.tar.gz -text
+# The community harness checks the SHA256 of this exact fixture.
+examples/community-validation/correction.jsonl -text whitespace=cr-at-eol

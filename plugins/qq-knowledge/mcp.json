@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "qqKnowledge": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "qq_knowledge.mcp_server"],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}

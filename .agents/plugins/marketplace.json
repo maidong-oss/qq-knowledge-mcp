@@ -1,0 +1,17 @@
+{
+  "name": "qq-knowledge-repo",
+  "plugins": [
+    {
+      "name": "qq-knowledge",
+      "source": {
+        "source": "local",
+        "path": "./plugins/qq-knowledge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security policy
+    url: https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately
+    about: Review the repository SECURITY.md and use GitHub private vulnerability reporting once enabled by the maintainer.
+  - name: NapCat support
+    url: https://github.com/NapNeko/NapCatQQ
+    about: NapCat installation and QQ connection issues belong to the third-party NapCat project.

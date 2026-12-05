@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qq-knowledge-mcp"
+version = "0.2.0rc3"
+description = "Local-first read-only QQ knowledge retrieval for Codex"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+license-files = ["LICENSE"]
+dependencies = [
+  "mcp>=1.26,<2",
+  "httpx>=0.28.1,<0.29",
+  "pypdf>=6.21.4,<7",
+  "python-docx>=1.2,<2",
+  "pywin32>=311; sys_platform == 'win32'",
+  "tomlkit>=0.15.2,<0.16"
+]
+
+[project.scripts]
+qqk = "qq_knowledge.cli:main"
+qqk-desktop = "qq_knowledge.desktop:main"
+
+[tool.setuptools.packages.find]
+include = ["qq_knowledge*"]
+
+[tool.setuptools.package-data]
+qq_knowledge = ["assets/demo.jsonl", "assets/*.json", "assets/qq-research/SKILL.md"]

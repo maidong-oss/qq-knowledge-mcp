@@ -1,0 +1,3 @@
+{"group_id":"10001","group_name":"演示技术群","message_id":101,"time":1760000000,"sender":"demo","message":[{"type":"text","data":{"text":"在 Python 项目中遇到数据库连接超时，确认连接池未及时释放。"}}]}
+{"group_id":"10001","group_name":"演示技术群","message_id":102,"time":1760000400,"sender":"dev","message":[{"type":"reply","data":{"id":"101"}},{"type":"text","data":{"text":"修正：先检查 socket timeout 配置，再测量连接池占用，别直接增大池大小。"}}]}
+{"group_id":"10002","group_name":"演示资源群","message_id":201,"time":1760000600,"sender":"demo","text":"示例 Kubernetes 排障清单见群文件 README.md。"}

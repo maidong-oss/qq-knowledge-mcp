@@ -1,0 +1,98 @@
+name: Windows Release Acceptance
+
+on:
+  workflow_dispatch:
+    inputs:
+      compatibility_checks:
+        description: Run only synthetic Windows/macOS diagnostics and targeted tests
+        type: boolean
+        default: false
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  compatibility-checks:
+    if: inputs.compatibility_checks == true
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-15-intel]
+        python: ['3.11', '3.12', '3.13']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements-dev.txt -e ./plugins/qq-knowledge
+      - run: python scripts/privacy_scan.py --require-git
+      - name: Synthetic owner and parser diagnostics (no SIDs, paths or content)
+        run: python scripts/diagnose_platform.py
+      - name: Synthetic SQLite concurrency stress (all failures counted)
+        if: matrix.os == 'windows-latest'
+        run: python scripts/stress_storage.py --rounds 200
+      - name: Relevant compatibility tests
+        if: always()
+        run: python -m pytest -q tests/test_p0_hardening.py tests/test_onboarding.py tests/test_extract.py tests/test_parser_limits.py tests/test_windows_storage.py tests/test_runtime_layout.py tests/test_parser_process.py tests/test_smoke_diagnostics.py tests/test_sidecar_race.py tests/test_windows_sidecar_pin.py
+  build-and-install-acceptance:
+    if: inputs.compatibility_checks != true
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install dependencies
+        run: |
+          python -m pip install pip==26.2.2
+          python -m pip install -r requirements-dev.txt -r packaging/windows/requirements-build.txt -e ./plugins/qq-knowledge
+      - name: Privacy gate
+        run: python scripts/privacy_scan.py --require-git
+      - name: Static checks
+        run: |
+          python -m ruff check .
+          python -m ruff format --check .
+      - name: Full pytest
+        run: python -m pytest -q
+      - name: Install Inno Setup
+        shell: pwsh
+        run: |
+          choco install innosetup --no-progress -y
+          $iscc = Get-ChildItem 'C:\Program Files (x86)\Inno Setup*\ISCC.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $iscc) { throw 'ISCC.exe not found after Inno Setup installation' }
+          "ISCC=$($iscc.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      - name: Build EXE, Agent ZIP and run bundle smoke test
+        shell: pwsh
+        run: .\scripts\build_windows.ps1 -Iscc $env:ISCC -OutputDir dist
+      - name: Run EXE and ZIP lifecycle acceptance
+        shell: pwsh
+        run: |
+          $setup = Get-ChildItem dist\QQKnowledge-*-windows-x64-setup.exe | Select-Object -First 1
+          if (-not $setup) { throw 'setup.exe missing' }
+          python scripts/smoke_agent_install.py --bundle dist\QQKnowledge --setup $setup.FullName
+      - name: Run reviewed PowerShell acceptance in a fresh test directory
+        shell: pwsh
+        run: |
+          $setup = Get-ChildItem dist\QQKnowledge-*-windows-x64-setup.exe | Select-Object -First 1
+          $zip = Get-ChildItem dist\QQKnowledge-*-windows-x64.zip | Select-Object -First 1
+          if (-not $setup -or -not $zip) { throw 'Windows release files missing' }
+          $qaRoot = Join-Path $env:RUNNER_TEMP ('qqk-reviewed-' + [guid]::NewGuid().ToString('N'))
+          .\scripts\windows_acceptance.ps1 -SetupExe $setup.FullName -AgentZip $zip.FullName -WorkRoot $qaRoot -KeepWorkingDirectory
+      - name: Verify release checksums
+        shell: pwsh
+        run: python scripts/checksums.py verify dist
+      - name: Upload built Windows artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: qqk-windows-release
+          path: |
+            dist/QQKnowledge-*.exe
+            dist/QQKnowledge-*.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error

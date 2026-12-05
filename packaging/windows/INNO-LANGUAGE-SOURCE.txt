@@ -1,0 +1,7 @@
+ChineseSimplified.isl is an unchanged upstream translation, not project/user QQ data.
+Source: https://github.com/jrsoftware/issrc/blob/is-6_7_1/Files/Languages/Unofficial/ChineseSimplified.isl
+Upstream tree: cfdf48923178df4b4f040e038b423aa555a61ffc
+Git blob: d6a11c4490de07dad443ade668289fc954dfa1ed
+SHA256: 7d544b9bb1d142cfa11f2e5d3cc8abe2e55f8e066c5124e3772675aa236e1278
+Original translator attribution is retained. See INNO-LANGUAGE-LICENSE.txt.
+Vendored to avoid depending on optional language files in a runner's Inno install.
