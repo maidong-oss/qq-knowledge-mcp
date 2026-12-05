@@ -1,14 +1,18 @@
 # QQ Knowledge MCP
 
-**Source repository preview awaiting approval.** This page covers source, developer documentation, and synthetic testing. The Windows x64 installers require separate pre-release approval. Previously validated private packages remain reference artifacts.
+**Public source preview.** Start with a synthetic offline trial to see how search results cite original QQ group messages and later corrections. Windows x64 installers are on hold.
 
 Search technical discussions and group files from explicitly authorized QQ groups, inspect later corrections, and provide Codex with traceable citations. The index stays local.
 
 **This is a read-only knowledge connector, not a QQ chatbot.** It never sends or forwards messages, replies automatically, or manages groups or members.
 
-[中文](README.md) · [Install guide](docs/INSTALL.md) · [Windows guide](docs/WINDOWS.md) · [Update and uninstall](docs/UPDATE_UNINSTALL.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Validation](docs/RELEASE_VALIDATION.md)
+[Synthetic offline trial](docs/SOURCE_TRIAL.md) · [中文](README.md) · [Codex integration](docs/INTEGRATION.md) · [FAQ](docs/FAQ.md) · [Security](SECURITY.md) · [Feedback](https://github.com/maidong-oss/qq-knowledge-mcp/issues/new/choose)
 
 > **Pre-release candidate 0.2.0-rc.3-onboarding2**, based on onboarding2. The installer is unsigned. Clean Windows, normal-user DPAPI, live QQ/NapCat, and autonomous model retrieval are not yet verified; start with the synthetic demo.
+
+## Quick trial
+
+Install from source, import nine fictional messages, and run two searches to see the original recommendation, its later correction, and their `qqk://` citations. The trial uses Python 3.11+ and bundled data. It runs without a QQ login, NapCat, or a model session. [Commands and expected results](docs/SOURCE_TRIAL.md)
 
 ## Install on Windows after pre-release approval
 

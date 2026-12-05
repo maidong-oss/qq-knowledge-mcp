@@ -1,14 +1,18 @@
 # QQ Knowledge MCP
 
-**源码公开版 · 待审批。** 此页提供源码、开发文档和合成测试入口。Windows x64 安装附件由独立的 GitHub Pre-release 审批；通过旧私有 CI 的安装包仅保留作验收基准。
+**源码公开预览。** 从合成离线试用开始，检查如何找回 QQ 群讨论的原文引用与后续更正。Windows x64 安装制品暂缓发布。
 
 从明确授权的 QQ 群讨论、聊天记录和群文件中检索技术知识，让 Codex 回答时附上可追溯的来源。索引保存在本机；遇到后续纠正时可查看上下文。
 
 **这是只读知识检索工具，不是 QQ 聊天机器人。** 它不会发送消息、自动回复、转发或管理群成员。
 
-[English](README.en.md) · [安装教程](docs/INSTALL.md) · [Windows 指南](docs/WINDOWS.md) · [更新与卸载](docs/UPDATE_UNINSTALL.md) · [常见问题](docs/FAQ.md) · [安全与隐私](SECURITY.md) · [本版验证](docs/RELEASE_VALIDATION.md)
+[合成离线试用](docs/SOURCE_TRIAL.md) · [English](README.en.md) · [接入 Codex](docs/INTEGRATION.md) · [常见问题](docs/FAQ.md) · [安全与隐私](SECURITY.md) · [反馈](https://github.com/maidong-oss/qq-knowledge-mcp/issues/new/choose)
 
 > **预发布候选版 0.2.0-rc.3-onboarding2**，基于 onboarding2。安装器尚未签名；干净 Windows、正常账户凭证保护、真实 QQ/NapCat 和模型主动检索尚待单独验收。先使用合成演示。
+
+## 快速试用
+
+从源码安装并导入 9 条虚构消息，再做两次搜索，核对原建议、后续更正和 `qqk://` 引用。只需 Python 3.11+，测试数据随源码提供。合成试用无需登录 QQ、安装 NapCat 或连接模型。 [完整命令与验收结果](docs/SOURCE_TRIAL.md)
 
 ## Windows 双击安装（独立预发布获批后）
 

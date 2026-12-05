@@ -1,6 +1,6 @@
 # 高级使用、开发与构建
 
-面向开发者；普通用户请从 [README](../README.md) 的 EXE 或 Agent ZIP 开始。Python 版本为 `0.2.0rc3`；插件、Git 标签和用户界面版本为 `0.2.0-rc.3-onboarding2`，是同一预发布候选版，基于 onboarding2。
+面向开发者和社区试用者。当前可从源码安装并运行 [合成离线试用](SOURCE_TRIAL.md)。Windows 安装制品暂缓发布。Python 版本为 `0.2.0rc3`；插件、Git 标签和用户界面版本为 `0.2.0-rc.3-onboarding2`，是同一预发布候选版，基于 onboarding2。
 
 ## 源码安装
 
