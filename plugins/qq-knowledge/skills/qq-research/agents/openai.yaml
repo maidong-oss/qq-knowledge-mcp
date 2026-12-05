@@ -1,3 +1,4 @@
 interface:
-  display_name: "QQ Knowledge Research"
-  short_description: "Search approved QQ groups and cite discussion or file evidence"
+  display_name: "QQ Research"
+  short_description: "Find authorized QQ evidence and verify later corrections"
+  default_prompt: "Use $qq-research to check what we decided about the database connection pool and cite any later correction."
