@@ -1,5 +1,9 @@
 # QQ Knowledge MCP
 
+[![MCP 源码预览 0.2.0-rc.3-onboarding2](https://img.shields.io/badge/MCP_source-v0.2.0--rc.3--onboarding2-blue)](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip)
+
+[下载源码 ZIP](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip) · [发行页](https://github.com/maidong-oss/qq-knowledge-mcp/releases) · [配套 QQ Research Skill](https://github.com/maidong-oss/qq-research-skill/releases/tag/v0.1.0-rc.1)
+
 **源码公开预览。** 从合成离线试用开始，检查如何找回 QQ 群讨论的原文引用与后续更正。Windows x64 安装制品暂缓发布。
 
 从明确授权的 QQ 群讨论、聊天记录和群文件中检索技术知识，让 Codex 回答时附上可追溯的来源。索引保存在本机；遇到后续纠正时可查看上下文。

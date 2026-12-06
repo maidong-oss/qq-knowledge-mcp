@@ -1,5 +1,9 @@
 # QQ Knowledge MCP
 
+[![MCP source preview 0.2.0-rc.3-onboarding2](https://img.shields.io/badge/MCP_source-v0.2.0--rc.3--onboarding2-blue)](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip)
+
+[Download source ZIP](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip) · [Releases](https://github.com/maidong-oss/qq-knowledge-mcp/releases) · [Companion QQ Research Skill](https://github.com/maidong-oss/qq-research-skill/releases/tag/v0.1.0-rc.1)
+
 **Public source preview.** Start with a synthetic offline trial to see how search results cite original QQ group messages and later corrections. Windows x64 installers are on hold.
 
 Search technical discussions and group files from explicitly authorized QQ groups, inspect later corrections, and provide Codex with traceable citations. The index stays local.
