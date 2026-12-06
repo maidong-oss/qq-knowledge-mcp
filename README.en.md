@@ -1,10 +1,10 @@
 # QQ Knowledge MCP
 
-[![MCP source preview 0.2.0-rc.3-onboarding2](https://img.shields.io/badge/MCP_source-v0.2.0--rc.3--onboarding2-blue)](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip)
+[![MCP source preview 0.2.0-rc.3-onboarding2](https://img.shields.io/badge/MCP_source-v0.2.0--rc.3--onboarding2-blue)](https://github.com/maidong-oss/qq-knowledge-mcp/releases/tag/source-v0.2.0-rc.3-onboarding2)
 
-[Download source ZIP](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip) · [Releases](https://github.com/maidong-oss/qq-knowledge-mcp/releases) · [Companion QQ Research Skill](https://github.com/maidong-oss/qq-research-skill/releases/tag/v0.1.0-rc.1)
+[Download source ZIP](https://github.com/maidong-oss/qq-knowledge-mcp/releases/download/source-v0.2.0-rc.3-onboarding2/QQKnowledge-0.2.0-rc.3-onboarding2-source.zip) · [SHA256 checksums](https://github.com/maidong-oss/qq-knowledge-mcp/releases/download/source-v0.2.0-rc.3-onboarding2/SHA256SUMS.txt) · [Source-only pre-release](https://github.com/maidong-oss/qq-knowledge-mcp/releases/tag/source-v0.2.0-rc.3-onboarding2) · [Companion QQ Research Skill rc.2](https://github.com/maidong-oss/qq-research-skill/releases/tag/v0.1.0-rc.2)
 
-**Public source preview.** Start with a synthetic offline trial to see how search results cite original QQ group messages and later corrections. Windows x64 installers are on hold.
+**Source-only pre-release.** Start with a synthetic offline trial to see how search results cite original QQ group messages and later corrections. Windows x64 installers are on hold.
 
 Search technical discussions and group files from explicitly authorized QQ groups, inspect later corrections, and provide Codex with traceable citations. The index stays local.
 
@@ -20,7 +20,7 @@ Install from source, import nine fictional messages, and run two searches to see
 
 ## Install on Windows after pre-release approval
 
-Once approved, download the Windows x64 installer and its `SHA256SUMS.txt` from the same [release](../../releases). Verify the source and SHA256, then double-click the installer. Python, pip and Git are not needed for the bundled Windows program. SHA256 verifies integrity only. If no release is available, see the development guide.
+Once approved, download the Windows x64 installer and its `SHA256SUMS.txt` from the same [release](../../releases). Verify the source and SHA256, then double-click the installer. Python, pip and Git are not needed for the bundled Windows program. SHA256 verifies integrity only. For the current source-only preview, follow the source trial guide.
 
 Choose program-only installation and open the wizard. Its three steps select a source, confirm authorization/import, and connect Codex. Restart Codex after successful connection.
 

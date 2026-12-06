@@ -1,10 +1,10 @@
 # QQ Knowledge MCP
 
-[![MCP 源码预览 0.2.0-rc.3-onboarding2](https://img.shields.io/badge/MCP_source-v0.2.0--rc.3--onboarding2-blue)](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip)
+[![MCP 源码预览 0.2.0-rc.3-onboarding2](https://img.shields.io/badge/MCP_source-v0.2.0--rc.3--onboarding2-blue)](https://github.com/maidong-oss/qq-knowledge-mcp/releases/tag/source-v0.2.0-rc.3-onboarding2)
 
-[下载源码 ZIP](https://github.com/maidong-oss/qq-knowledge-mcp/archive/fd25074173f380079bd93b4252280093146d1996.zip) · [发行页](https://github.com/maidong-oss/qq-knowledge-mcp/releases) · [配套 QQ Research Skill](https://github.com/maidong-oss/qq-research-skill/releases/tag/v0.1.0-rc.1)
+[下载源码 ZIP](https://github.com/maidong-oss/qq-knowledge-mcp/releases/download/source-v0.2.0-rc.3-onboarding2/QQKnowledge-0.2.0-rc.3-onboarding2-source.zip) · [SHA256 校验](https://github.com/maidong-oss/qq-knowledge-mcp/releases/download/source-v0.2.0-rc.3-onboarding2/SHA256SUMS.txt) · [纯源码预发布](https://github.com/maidong-oss/qq-knowledge-mcp/releases/tag/source-v0.2.0-rc.3-onboarding2) · [配套 QQ Research Skill rc.2](https://github.com/maidong-oss/qq-research-skill/releases/tag/v0.1.0-rc.2)
 
-**源码公开预览。** 从合成离线试用开始，检查如何找回 QQ 群讨论的原文引用与后续更正。Windows x64 安装制品暂缓发布。
+**纯源码预发布。** 从合成离线试用开始，检查如何找回 QQ 群讨论的原文引用与后续更正。Windows x64 安装制品暂缓发布。
 
 从明确授权的 QQ 群讨论、聊天记录和群文件中检索技术知识，让 Codex 回答时附上可追溯的来源。索引保存在本机；遇到后续纠正时可查看上下文。
 
@@ -20,7 +20,7 @@
 
 ## Windows 双击安装（独立预发布获批后）
 
-1. Windows 预发布获批后，从本项目的 [Releases 页面](../../releases) 下载该发行列出的 x64 安装器和同一发行的 `SHA256SUMS.txt`。若尚无发行，可先按开发文档从源码使用。
+1. Windows 预发布获批后，从本项目的 [Releases 页面](../../releases) 下载该发行列出的 x64 安装器和同一发行的 `SHA256SUMS.txt`。当前可按纯源码预发布的试用说明从源码使用。
 2. 核对文件来源和 SHA256，再双击安装。普通安装无需预装 Python、pip 或 Git，也通常无需管理员权限。SHA256 可发现文件变化，不能证明发布者身份。
 3. 在安装界面选择“先安装程序”，完成后打开 QQ Knowledge，按下面的三步向导配置。
 4. 关闭安装界面后，重启 Codex；在状态首页看到“Codex：已连接”后，用合成示例测试检索。
