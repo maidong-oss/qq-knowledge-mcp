@@ -1,5 +1,7 @@
 # Windows 一键验收脚本
 
+当前公开发行仅提供源码。请先按 [社区测试指南](COMMUNITY_TESTING.md) 完成合成试用。 本页用于未来独立 Windows 预发布的候选制品验收。
+
 `WINDOWS_ACCEPTANCE.ps1` 用于在隔离临时目录中验证最终 Windows 发布包。脚本只使用合成演示数据，不读取真实 QQ 群、NapCat 或用户 Codex 配置。
 
 ## 前置条件

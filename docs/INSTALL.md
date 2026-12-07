@@ -1,10 +1,10 @@
-# 普通用户安装教程
+# Windows 安装教程（未来独立预发布）
 
-适用 Windows 10/11 x64。当前版本：`0.2.0-rc.3-onboarding2`，预发布、未签名。
+当前公开发行仅提供源码。请先按 [社区测试指南](COMMUNITY_TESTING.md) 完成合成试用。 以下步骤供独立 Windows 预发布获批并提供对应附件后使用，适用 Windows 10/11 x64。
 
 ## 1. 下载并校验
 
-从 GitHub Releases 下载：
+独立 Windows 预发布获批后，从该发行下载其列出的安装附件和同版校验清单。以下为候选文件名：
 
 - `QQKnowledge-0.2.0-rc.3-onboarding2-windows-x64-setup.exe`
 - 或 `QQKnowledge-0.2.0-rc.3-onboarding2-windows-x64.zip`

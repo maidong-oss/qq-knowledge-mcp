@@ -9,8 +9,8 @@
 | Windows SQLite 并发 | 三个 Python 版本各 1,600 次打开，合计 4,800 次，0 失败 |
 | MCP 与合成纠错 | 四个读取工具成功，两项刷新在离线状态按预期拒绝。协议测试取回 `qqk://group/10001/message/109` |
 
-011 Windows 候选使用 CPython 3.14.10 x64。通用 CI 11/11、Windows 安装验收 11/11、冻结程序 MCP 和运行时并发测试均通过。额外的 Windows 源码兼容测试出现 Python 3.11.9 并发 3/1,600 次失败，Python 3.12 和 3.13 各为 0/1,600。011 附件和运行时来源随单独审批的 Windows 预发布说明提供。
+011 Windows 候选使用 CPython 3.14.10 x64。通用 CI 11/11、Windows 安装验收 11/11、冻结程序 MCP 和运行时并发测试均通过。额外的 Windows 源码兼容测试出现 Python 3.11.9 并发 3/1,600 次失败，Python 3.12 和 3.13 各为 0/1,600。Windows 制品暂未发布。
 
-**社区待验收**　干净 Windows 标准账户首装、正常账户 DPAPI、真实 QQ/NapCat/CDN、Codex 自主检索与引用、macOS arm64。安装器未签名。
+**独立待验收**　真实 QQ/NapCat/CDN、Codex 自主检索与引用、macOS arm64。干净 Windows 标准账户首装和正常账户 DPAPI 归入未来 Windows 预发布验收，候选安装器未签名。当前社区试用使用源码和合成数据。
 
 [参加社区测试](COMMUNITY_TESTING.md) · [发布说明](RELEASE_NOTES.md)

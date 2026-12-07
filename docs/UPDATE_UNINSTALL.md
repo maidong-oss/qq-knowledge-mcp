@@ -1,4 +1,6 @@
-# 更新、回滚与卸载
+# Windows 安装包的更新、回滚与卸载
+
+当前公开发行仅提供源码。请先按 [社区测试指南](COMMUNITY_TESTING.md) 完成合成试用。 以下步骤适用于独立 Windows 预发布获批后的 EXE 或 Agent ZIP 安装。
 
 ## 更新
 

@@ -1,6 +1,6 @@
-# Windows 图形化安装与首次使用
+# Windows 图形化安装与首次使用（未来独立预发布）
 
-适用：Windows 10/11 x64，普通个人账户。当前为未签名候选版；核对发布文件 SHA256，不要关闭系统安全防护。干净系统与正常用户 DPAPI 验收状态见 INSTALL_VALIDATION.md。
+当前公开发行仅提供源码。请先按 [社区测试指南](COMMUNITY_TESTING.md) 完成合成试用。 以下是独立 Windows 预发布参考，适用 Windows 10/11 x64 普通账户。候选制品未签名。干净系统与正常用户 DPAPI 验收状态见 [验证摘要](RELEASE_VALIDATION.md)。
 
 发布文件自检和隔离生命周期验收见 [Windows 一键验收](WINDOWS_ACCEPTANCE.md)。
 

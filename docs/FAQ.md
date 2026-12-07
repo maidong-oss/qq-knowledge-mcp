@@ -6,7 +6,7 @@
 
 ## 没有 NapCat 可以用吗？
 
-可以。使用本地文件导入或合成演示。截至 2026-11-30，NapCat 上游 README 标记 Ending，原仓库没有 Releases 或 Tags。已有可信本机服务时可尝试接入。 [NapCat 上游](https://github.com/NapNeko/NapCatQQ) · [原发行页](https://github.com/NapNeko/NapCatQQ/releases)
+可以。当前公开发行可以直接做 [源码合成试用](COMMUNITY_TESTING.md)。截至 2026-11-30，NapCat 上游 README 标记 Ending，原发行页没有安装附件。已有可信本机服务时可尝试接入。 [NapCat 上游](https://github.com/NapNeko/NapCatQQ) · [原发行页](https://github.com/NapNeko/NapCatQQ/releases)
 
 ## 支持哪些聊天记录和文件？
 
@@ -35,10 +35,10 @@
 
 ## Codex 中看不到 qqKnowledge 工具
 
-1. 确认程序状态页显示 Codex 已连接。
+1. 确认已按 [源码集成说明](INTEGRATION.md) 配置并启动本地 MCP。
 2. 完全退出并重新启动 Codex。
 3. 检查是否存在未知同名 MCP 或用户修改过的 Skill；程序会拒绝覆盖，不会假装成功。
-4. 在 Windows 指南中运行诊断和故障排查步骤。
+4. 如果是未来独立 Windows 发行的安装包，先确认状态页显示 Codex 已连接。 [Windows 诊断参考](WINDOWS.md#故障排查)
 
 ## Codex 没有主动搜索
 
@@ -48,11 +48,11 @@ MCP 工具可用不等于模型一定主动调用。可以显式说：
 
 如果客户端限制工具调用或上下文，结果可能仍然为空。
 
-## Windows 提示危险或阻止运行
+## 未来 Windows 发行遇到系统安全提示怎么办？
 
-这是未签名预发布版。先核对下载来源和 SHA256，再按组织安全策略处理。SHA256 不能证明发布者身份；不要为了安装而关闭系统安全防护。
+当前发行仅提供源码。未来独立 Windows 发行应按发布页核对来源、签名状态和 SHA256，再按组织安全策略处理。SHA256 只能验证完整性。请保持系统防护开启。
 
-## 更新或卸载会删除我的知识库吗？
+## 未来 Windows 安装包的更新或卸载会删除知识库吗？
 
 默认不会。更新和卸载保留知识库、授权、配置和备份。删除数据必须显式添加 `--delete-data --confirm-delete-data`，并由用户本人确认。
 

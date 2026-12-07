@@ -14,23 +14,9 @@
 
 也可用 `scripts/install.ps1` 或 `scripts/install.sh`。脚本不会连接 QQ 或修改 Codex 配置。
 
-## 合成离线演示
+## 合成离线试用
 
-Windows PowerShell：
-
-    $env:QQK_GROUP_IDS = '10001,10002'
-    $env:QQK_DB_PATH = "$env:LOCALAPPDATA/qq-knowledge/demo.sqlite3"
-    ./.venv/Scripts/qqk.exe import-jsonl ./examples/demo.jsonl
-    ./.venv/Scripts/qqk.exe search '连接池'
-
-macOS/Linux：
-
-    export QQK_GROUP_IDS='10001,10002'
-    export QQK_DB_PATH="$HOME/.qq-knowledge/demo.sqlite3"
-    .venv/bin/qqk import-jsonl examples/demo.jsonl
-    .venv/bin/qqk search '连接池'
-
-这里群号、记录和内容均为合成样例；真实使用必须由用户明确授权。不要把真实数据库、导出、附件、令牌或私有路径放进仓库。
+使用公开源码预发布对应的步骤、临时索引和九条虚构消息。 [SOURCE_TRIAL.md](SOURCE_TRIAL.md)
 
 ## NapCat 与文件
 
